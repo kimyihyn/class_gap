@@ -4,8 +4,8 @@
 
 ## 구성 파일
 - `app.py` — 웹사이트 본체 (모노크롬 디자인 · Plotly 시각화)
-- `content.py` — 워드 원문 텍스트 (본문/해석은 원문 그대로)
-- `class_gap.db` — 원본 SQLite DB (변형 없이 그대로 사용: gageum · uisik · kgss)
+- `content.py` — 워드 원문 텍스트 
+- `class_gap.db` — 원본 SQLite DB
 - `requirements.txt` — 의존성
 
 ## 링크
